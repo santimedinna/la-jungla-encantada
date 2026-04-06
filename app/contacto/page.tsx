@@ -30,7 +30,7 @@ export default function ContactoPage() {
       name: "Email",
       desc: "Presupuestos formales",
       icon: <Mail size={32} />,
-      link: "lajunglaencantadacba@gmail.com",
+      link: "mailto:lajunglaencantadacba@gmail.com",
       iconBg: "bg-sky-600",
       hover: "hover:bg-white/40"
     },

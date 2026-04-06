@@ -64,7 +64,7 @@ export const services: Service[] = [
     ],
     dimensions: "7m de diámetro",
     duration: "Hasta 5 horas",
-    price: "Consultar por WhatsApp",
+    price: "150.000",
     images: [
       "/juegos/reloj.jpg",
       "/juegos/reloj-2.jpg",
@@ -163,7 +163,7 @@ export const services: Service[] = [
     ],
     dimensions: "6m x 4m aprox.",
     duration: "Jornada completa",
-    price: "Consultar por WhatsApp",
+    price: "150.000",
     images: [
       "/juegos/palmera.jpg",
       "/juegos/palmera-2.jpg",
@@ -185,7 +185,7 @@ export const services: Service[] = [
     description: "El clásico inflable que se adapta a cualquier jardín. Ideal para los más chiquitos.",
     dimensions: "3m x 3m",
     duration: "Jornada completa",
-    price: "Consultar por WhatsApp",
+    price: "100.000",
     images: ["/juegos/3x3.jpg"],
     category: [
       "Inflable clasico",
@@ -259,7 +259,7 @@ export const services: Service[] = [
     ],
     dimensions: "9m diámetro x 8m alto",
     duration: "Jornada completa",
-    price: "Consultar por WhatsApp",
+    price: "300.000",
     images: [
       "/juegos/miniom.jpg",
       "/juegos/miniom-2.jpg",
@@ -315,7 +315,7 @@ export const services: Service[] = [
     description: "Doble caída y zona previa de obstáculos con túneles circulares. El rey de las Pool Parties.",
     dimensions: "7m x 4m aprox.",
     duration: "Jornada completa",
-    price: "Consultar por WhatsApp",
+    price: "120.000",
     images: [
       "/juegos/acuatico-con-obstaculos.jpeg",
       "/juegos/acuatico-con-obstaculos-2.jpeg",
@@ -335,7 +335,7 @@ export const services: Service[] = [
     description: "Nuestro juego insignia. Diseño vibrante lleno de animales, seguro y espacioso.",
     dimensions: "5m x 4m",
     duration: "Jornada completa",
-    price: "Consultar por WhatsApp",
+    price: "150.000",
     images: ["/juegos/castillo-jungla.jpeg"],
     category: [
       "Juegos de cumple",
@@ -727,7 +727,7 @@ export const services: Service[] = [
     description: "Ideal para marcar ingresos o metas en maratones y eventos.",
     dimensions: "6m x 4m",
     duration: "Consultar",
-    price: "Consultar por WhatsApp",
+    price: "100.000",
     images: ["/juegos/arco-publicitario.jpg"],
     category: [
       "Corporativo",

@@ -2,9 +2,10 @@
 import { notFound } from "next/navigation";
 import { services } from "@/lib/services";
 import ImageCarousel from "@/components/ImageCarousel";
-import ServiceSpecs from "@/components/ServiceSpecs"; // Importamos el componente nuevo
+import ServiceSpecs from "@/components/ServiceSpecs";
+import Footer from "@/components/cta";
 import { CheckCircle2, ShieldCheck, Zap } from "lucide-react";
-import { Zap as ZapIcon } from "lucide-react"; 
+import { Zap as ZapIcon } from "lucide-react";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -17,6 +18,7 @@ export default async function ServicePage({ params }: Props) {
   if (!service) return notFound();
 
   return (
+    <>
     <main className="pt-28 pb-24 bg-white min-h-screen">
       <div className="max-w-7xl mx-auto px-6">
         
@@ -107,5 +109,7 @@ export default async function ServicePage({ params }: Props) {
 
       </div>
     </main>
+    <Footer />
+    </>
   );
 }

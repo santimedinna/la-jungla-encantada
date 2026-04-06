@@ -5,6 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { services } from "@/lib/services";
 import ImageCarousel from "@/components/ImageCarousel";
+import Footer from "@/components/cta";
 import { Ruler, Zap, Sparkles } from "lucide-react";
 
 export default function ServiciosPage() {
@@ -33,6 +34,7 @@ export default function ServiciosPage() {
     : services.filter(s => s.category.includes(activeCategory));
 
   return (
+    <>
     <main className="pt-32 pb-24 bg-gradient-to-tr from-slate-50 via-white to-white min-h-screen">
       <div className="max-w-7xl mx-auto px-6">
 
@@ -137,5 +139,7 @@ export default function ServiciosPage() {
         }
       `}</style>
     </main>
+    <Footer />
+    </>
   );
 }

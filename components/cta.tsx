@@ -63,6 +63,19 @@ export default function Footer() {
           <p className="text-[10px] md:text-[11px] text-gray-400 uppercase tracking-[0.2em] md:border-l md:border-gray-200 md:pl-8">
             © {new Date().getFullYear()} La Jungla Encantada
           </p>
+
+          {/* Crédito desarrollador */}
+          <p className="text-[10px] md:text-[11px] text-gray-300 uppercase tracking-[0.2em] md:border-l md:border-gray-200 md:pl-8">
+            Sitio desarrollado por{" "}
+            <a
+              href="https://levelgrowthagency.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-gray-400 transition-colors"
+            >
+              Level Growth
+            </a>
+          </p>
         </div>
 
       </div>
