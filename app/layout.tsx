@@ -3,8 +3,13 @@ import WhatsAppButton from "../components/whatsapp-button";
 import Navbar from "@/components/navbar";
 
 export const metadata = {
-  title: "Parque Diversión",
-  description: "Diversión para todas las edades con inflables, toro mecánico y más",
+  title: "La Jungla Encantada — Alquiler de Juegos e Inflables en Córdoba",
+  description: "Alquiler de juegos e inflables premium en Córdoba. Inflables, toro mecánico, juegos acuáticos y más para tu evento. +20 años de experiencia.",
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({

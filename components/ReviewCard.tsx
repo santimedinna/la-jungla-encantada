@@ -40,7 +40,7 @@ export default function ReviewCard({ review }: { review: Review }) {
             </span>
             <span className="text-gray-300 text-xs">•</span>
             {/* Fuente de la reseña */}
-            <span className="text-[10px] text-gray-400 font-bold uppercase">
+            <span className="text-[10px] text-gray-600 font-bold uppercase">
               {review.source}
             </span>
           </div>

@@ -13,11 +13,11 @@ export default function FeaturedServices() {
         {/* ENCABEZADO */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="text-left">
-            <span className="text-sky-500 font-black uppercase tracking-[0.3em] text-[10px] mb-3 block">
+            <span className="text-sky-700 font-black uppercase tracking-[0.3em] text-[10px] mb-3 block">
               Exclusivos de Córdoba
             </span>
             <h2 className="text-4xl md:text-6xl font-black text-gray-900 tracking-tighter leading-tight">
-              Los más <span className="text-sky-500">pedidos</span>
+              Los más <span className="text-sky-700">pedidos</span>
             </h2>
           </div>
           <Link 
@@ -56,13 +56,13 @@ export default function FeaturedServices() {
 
                 {/* MINI SPECS */}
                 <div className="mt-auto flex items-center justify-between py-5 border-t border-gray-50">
-                  <div className="flex items-center gap-2 text-gray-400">
+                  <div className="flex items-center gap-2 text-gray-600">
                     <Ruler size={14} strokeWidth={2.5} />
                     <span className="text-[10px] font-bold uppercase tracking-widest">
                       {service.dimensions || "Consultar"}
                     </span>
                   </div>
-                  <div className="flex items-center gap-2 text-sky-500/80">
+                  <div className="flex items-center gap-2 text-sky-700">
                     <Zap size={14} className="fill-current" />
                     <span className="text-[10px] font-black uppercase tracking-widest">Premium</span>
                   </div>
@@ -83,7 +83,7 @@ export default function FeaturedServices() {
         <div className="mt-20 flex justify-center">
           <Link
             href="/servicios"
-            className="group flex items-center gap-3 bg-sky-500 text-white px-12 py-5 rounded-[2rem] font-black uppercase text-xs tracking-widest hover:bg-sky-600 transition-all duration-300 shadow-[0_15px_30px_rgba(14,165,233,0.3)] hover:shadow-[0_20px_40px_rgba(14,165,233,0.4)]"
+            className="group flex items-center gap-3 bg-sky-600 text-white px-12 py-5 rounded-[2rem] font-black uppercase text-xs tracking-widest hover:bg-sky-700 transition-all duration-300 shadow-[0_15px_30px_rgba(14,165,233,0.3)] hover:shadow-[0_20px_40px_rgba(14,165,233,0.4)]"
           >
             Explorar Catálogo
             <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />

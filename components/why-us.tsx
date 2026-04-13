@@ -36,7 +36,7 @@ export default function WhyUs() {
         {/* ENCABEZADO */}
         <div className="text-center max-w-3xl mx-auto mb-20">
           <h2 className="text-4xl md:text-6xl font-black text-gray-900 tracking-tighter leading-tight">
-            ¿Por qué elegir <span className="text-sky-500">nuestro servicio</span>?
+            ¿Por qué elegir <span className="text-sky-700">nuestro servicio</span>?
           </h2>
         </div>
 

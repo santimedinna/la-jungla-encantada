@@ -29,7 +29,7 @@ export default function Footer() {
               <MessageCircle size={18} />
               <span>Consultar Disponibilidad</span>
             </a>
-            <p className="text-[10px] text-gray-400 mt-2 flex items-center gap-1.5 uppercase tracking-wider font-semibold">
+            <p className="text-[10px] text-gray-600 mt-2 flex items-center gap-1.5 uppercase tracking-wider font-semibold">
               <span className="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse"></span>
               Respuesta inmediata
             </p>
@@ -60,22 +60,10 @@ export default function Footer() {
           </div>
 
           {/* Registro de Marca / Copyright */}
-          <p className="text-[10px] md:text-[11px] text-gray-400 uppercase tracking-[0.2em] md:border-l md:border-gray-200 md:pl-8">
+          <p className="text-[10px] md:text-[11px] text-gray-600 uppercase tracking-[0.2em] md:border-l md:border-gray-200 md:pl-8">
             © {new Date().getFullYear()} La Jungla Encantada
           </p>
 
-          {/* Crédito desarrollador */}
-          <p className="text-[10px] md:text-[11px] text-gray-300 uppercase tracking-[0.2em] md:border-l md:border-gray-200 md:pl-8">
-            Sitio desarrollado por{" "}
-            <a
-              href="https://levelgrowthagency.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-gray-400 transition-colors"
-            >
-              Level Growth
-            </a>
-          </p>
         </div>
 
       </div>
