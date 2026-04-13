@@ -13,7 +13,7 @@ export default function FeaturedReviews() {
         {/* ENCABEZADO */}
         <div className="text-center md:text-left mb-16">
           <h2 className="text-4xl md:text-5xl font-black text-gray-900 mt-6 tracking-tighter">
-            Lo que dicen de <span className="text-sky-500">nosotros</span>
+            Lo que dicen de <span className="text-sky-700">nosotros</span>
           </h2>
         </div>
 
@@ -40,7 +40,7 @@ export default function FeaturedReviews() {
 
             <Link 
               href="/testimonios" 
-              className="group flex items-center gap-2 bg-sky-600 text-white px-8 py-3.5 rounded-[2rem] hover:bg-sky-700 transition-all duration-300 text-sm font-black uppercase tracking-tight"
+              className="group flex items-center gap-2 bg-sky-700 text-white px-8 py-3.5 rounded-[2rem] hover:bg-sky-800 transition-all duration-300 text-sm font-black uppercase tracking-tight"
             >
               Ver reseñas
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />

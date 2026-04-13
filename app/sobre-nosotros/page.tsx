@@ -12,11 +12,11 @@ export default function SobreNosotrosPage() {
 
           {/* CABECERA OPTIMIZADA */}
           <div className="text-center mb-12 md:mb-16">
-            <span className="text-sky-500 font-bold uppercase tracking-[0.2em] text-[10px] md:text-xs">
+            <span className="text-sky-700 font-bold uppercase tracking-[0.2em] text-[10px] md:text-xs">
               Nuestra esencia
             </span>
             <h1 className="text-4xl md:text-6xl font-black text-gray-900 mt-3 mb-6 tracking-tighter leading-none">
-              Creamos momentos <br/><span className="text-sky-500">inolvidables</span>
+              Creamos momentos <br/><span className="text-sky-700">inolvidables</span>
             </h1>
             {/* Texto con tamaño responsivo para no saturar en móvil */}
             <p className="text-gray-500 text-base md:text-lg leading-relaxed max-w-2xl mx-auto font-medium px-2 md:px-0">
@@ -31,7 +31,7 @@ export default function SobreNosotrosPage() {
             <div className="rounded-[2rem] md:rounded-[2.5rem] overflow-hidden shadow-2xl shadow-sky-100">
               <ImageCarousel images={eventImages} large />
             </div>
-            <p className="text-center text-[10px] text-gray-400 mt-4 tracking-widest uppercase">
+            <p className="text-center text-[10px] text-gray-600 mt-4 tracking-widest uppercase">
               Imágenes reales de nuestros eventos
             </p>
           </div>
@@ -62,8 +62,8 @@ export default function SobreNosotrosPage() {
                 { label: "Diversión", val: "100%" }, 
               ].map((stat, i) => (
                 <div key={i} className="bg-gray-50 p-5 md:p-6 rounded-2xl md:rounded-3xl text-center border border-gray-100">
-                  <p className="text-xl md:text-2xl font-black text-sky-500">{stat.val}</p>
-                  <p className="text-[10px] font-bold text-gray-400 uppercase mt-1">{stat.label}</p>
+                  <p className="text-xl md:text-2xl font-black text-sky-700">{stat.val}</p>
+                  <p className="text-[10px] font-bold text-gray-600 uppercase mt-1">{stat.label}</p>
                 </div>
               ))}
             </div>

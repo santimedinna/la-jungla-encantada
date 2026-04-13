@@ -25,7 +25,7 @@ export default function ReviewCard({ review }: { review: Review }) {
       {/* Info del Cliente */}
       <div className="flex items-center gap-4 border-t border-gray-100 pt-6">
         {/* Avatar con la inicial */}
-        <div className="w-12 h-12 bg-sky-500 text-white rounded-2xl flex items-center justify-center font-black text-lg shadow-lg shadow-sky-100 group-hover:rotate-6 transition-transform">
+        <div className="w-12 h-12 bg-sky-700 text-white rounded-2xl flex items-center justify-center font-black text-lg shadow-lg shadow-sky-100 group-hover:rotate-6 transition-transform">
           {review.name.charAt(0)}
         </div>
         

@@ -35,7 +35,7 @@ export default async function ServicePage({ params }: Props) {
             <div className="flex gap-4">
               <div className="flex-1 flex flex-col items-center p-4 bg-sky-50 rounded-3xl border border-sky-100">
                 <ShieldCheck className="text-sky-500 mb-2" size={20} />
-                <span className="text-[10px] font-black uppercase text-sky-600 tracking-tight">Seguro</span>
+                <span className="text-[10px] font-black uppercase text-sky-700 tracking-tight">Seguro</span>
               </div>
               <div className="flex-1 flex flex-col items-center p-4 bg-green-50 rounded-3xl border border-green-100">
                 <Zap className="text-green-500 mb-2" size={20} />
@@ -54,7 +54,7 @@ export default async function ServicePage({ params }: Props) {
 
           {/* COLUMNA DERECHA: INFO Y COMPRA */}
           <div className="flex flex-col">
-            <span className="text-sky-500 font-black uppercase tracking-[0.2em] text-xs mb-4">
+            <span className="text-sky-700 font-black uppercase tracking-[0.2em] text-xs mb-4">
               ¡Diversion asegurada!
             </span>
             <h1 className="text-4xl md:text-5xl font-black text-gray-900 mb-6 tracking-tighter leading-tight">
@@ -82,7 +82,7 @@ export default async function ServicePage({ params }: Props) {
               <ZapIcon className="fill-white" size={20} />
             </a>
             
-            <p className="text-center text-gray-400 text-xs mt-4 font-bold uppercase tracking-widest">
+            <p className="text-center text-gray-600 text-xs mt-4 font-bold uppercase tracking-widest">
               Respuesta inmediata • Córdoba & Alrededores
             </p>
           </div>
@@ -92,7 +92,7 @@ export default async function ServicePage({ params }: Props) {
         {service.highlights && service.highlights.length > 0 && (
           <div className="mt-24 pt-24 border-t border-gray-100">
             <h3 className="text-2xl font-black text-gray-900 mb-12 text-center">
-              ¿Por qué elegir <span className="text-sky-500">La Jungla</span>?
+              ¿Por qué elegir <span className="text-sky-700">La Jungla</span>?
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {service.highlights.map((item, index) => (

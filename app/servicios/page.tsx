@@ -40,11 +40,11 @@ export default function ServiciosPage() {
 
         {/* ENCABEZADO */}
         <div className="text-center mb-10 md:mb-16">
-          <span className="text-sky-500 font-black uppercase tracking-[0.3em] text-[10px] mb-4 block">
+          <span className="text-sky-700 font-black uppercase tracking-[0.3em] text-[10px] mb-4 block">
             Catálogo Completo
           </span>
           <h1 className="text-4xl md:text-6xl font-black text-gray-900 tracking-tighter mb-4">
-            Elegí tu propia <span className="text-sky-500">Aventura</span>
+            Elegí tu propia <span className="text-sky-700">Aventura</span>
           </h1>
         </div>
 
@@ -57,8 +57,8 @@ export default function ServiciosPage() {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2 md:px-6 md:py-3 rounded-full text-[9px] md:text-[10px] font-black uppercase tracking-widest transition-all duration-300 whitespace-nowrap border ${
                   activeCategory === cat
-                    ? "bg-sky-500 text-white border-sky-500 shadow-lg shadow-sky-200"
-                    : "bg-white text-gray-400 border-gray-100 hover:border-sky-200 hover:text-sky-500 shadow-sm"
+                    ? "bg-sky-700 text-white border-sky-700 shadow-lg shadow-sky-200"
+                    : "bg-white text-gray-600 border-gray-100 hover:border-sky-200 hover:text-sky-700 shadow-sm"
                 }`}
               >
                 {cat}
@@ -101,7 +101,7 @@ export default function ServiciosPage() {
                         {service.dimensions || "Consultar"}
                       </span>
                     </div>
-                    <div className="flex items-center gap-2 text-sky-500/80">
+                    <div className="flex items-center gap-2 text-sky-700">
                       <Zap size={14} className="fill-current" />
                       <span className="text-[10px] font-black uppercase tracking-widest">Premium</span>
                     </div>

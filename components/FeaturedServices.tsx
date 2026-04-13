@@ -83,7 +83,7 @@ export default function FeaturedServices() {
         <div className="mt-20 flex justify-center">
           <Link
             href="/servicios"
-            className="group flex items-center gap-3 bg-sky-600 text-white px-12 py-5 rounded-[2rem] font-black uppercase text-xs tracking-widest hover:bg-sky-700 transition-all duration-300 shadow-[0_15px_30px_rgba(14,165,233,0.3)] hover:shadow-[0_20px_40px_rgba(14,165,233,0.4)]"
+            className="group flex items-center gap-3 bg-sky-700 text-white px-12 py-5 rounded-[2rem] font-black uppercase text-xs tracking-widest hover:bg-sky-800 transition-all duration-300 shadow-[0_15px_30px_rgba(14,165,233,0.3)] hover:shadow-[0_20px_40px_rgba(14,165,233,0.4)]"
           >
             Explorar Catálogo
             <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />

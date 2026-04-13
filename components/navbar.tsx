@@ -58,6 +58,7 @@ export default function Navbar() {
               width={160}
               height={60}
               className="h-17 w-auto"
+              sizes="160px"
               priority
             />
           </Link>

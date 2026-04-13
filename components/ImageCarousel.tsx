@@ -55,7 +55,7 @@ export default function ImageCarousel({ images, large = false }: Props) {
           priority={current === 0}
           quality={80}
           className="object-cover transition-opacity duration-300"
-          sizes="(max-width: 768px) 100vw, 80vw"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
       </div>
 

@@ -17,7 +17,7 @@ export default function TestimoniosPage() {
           {/* ENCABEZADO */}
           <div className="text-center mb-20">
             <h1 className="text-4xl md:text-6xl font-black text-gray-900 mt-6 mb-10 tracking-tighter">
-              Lo que dicen de <br/><span className="text-sky-500">nuestro servicio</span>
+              Lo que dicen de <br/><span className="text-sky-700">nuestro servicio</span>
             </h1>
           </div>
 

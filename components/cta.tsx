@@ -24,7 +24,7 @@ export default function Footer() {
               href={`https://wa.me/5493516813555?text=${encodeURIComponent(`Hola! Quiero consultar disponibilidad para un evento`)}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-2 bg-sky-600 hover:bg-sky-700 text-white px-7 py-3 rounded-xl font-bold transition-all shadow-md shadow-sky-100 text-sm"
+              className="group flex items-center gap-2 bg-sky-700 hover:bg-sky-800 text-white px-7 py-3 rounded-xl font-bold transition-all shadow-md shadow-sky-100 text-sm"
             >
               <MessageCircle size={18} />
               <span>Consultar Disponibilidad</span>
