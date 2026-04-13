@@ -19,6 +19,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es">
+      <head>
+        <link rel="preconnect" href="https://la-jungla-encantada.vercel.app" />
+        <link rel="dns-prefetch" href="https://la-jungla-encantada.vercel.app" />
+      </head>
       <body className="bg-gray-50 text-gray-900">
         <Navbar />
         <WhatsAppButton />
