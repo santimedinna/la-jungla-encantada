@@ -11,9 +11,10 @@ export default function Hero() {
 
       <div className="relative z-10 flex flex-col items-center">
         <h1 className="text-5xl md:text-8xl font-black text-white mb-8 tracking-tighter leading-[0.95] md:leading-[0.9]">
-          Elevá el nivel <br />
-          de tu <span className="text-blue-900/30">evento</span>
-        </h1>
+  Elevá el nivel de tu{" "}
+  <span className="text-blue-900/30">evento</span>
+</h1>
+
 
         <h2 className="text-white/90 text-lg md:text-2xl mb-4 max-w-2xl mx-auto font-medium leading-relaxed">
           Alquiler de juegos e inflables premium en Córdoba.
